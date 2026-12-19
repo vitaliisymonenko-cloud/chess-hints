@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Шахові фігури</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-white">
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="color-group" id="colorGroup">
+        <button class="btn active" data-color="white">Білі</button>
+        <button class="btn" data-color="black">Чорні</button>
+      </div>
+
+      <div class="piece-group" id="pieceGroup">
+        <button class="btn active" data-piece="knight">♞ Кінь</button>
+        <button class="btn" data-piece="rook">♜ Тура</button>
+        <button class="btn" data-piece="bishop">♝ Слон</button>
+        <button class="btn" data-piece="queen">♛ Ферзь</button>
+        <button class="btn" data-piece="king">♚ Король</button>
+        <button class="btn" data-piece="pawn">♟ Пішак</button>
+      </div>
+
+      <button class="btn btn-clear" id="clearBtn">Очистити</button>
+    </aside>
+
+    <main class="board-area">
+      <h1>Можливі ходи шахових фігур</h1>
+      <p class="status" id="status">Оберіть фігуру та клікніть по будь-якій клітині дошки</p>
+      <canvas id="board" width="480" height="480"></canvas>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
